@@ -1,0 +1,26 @@
+# Permaweb Snapshot Risk Register
+
+The local corpus is a captured documentation set generated on **2026-10-13**: 232 indexed entries and 128,857 words. It is useful for offline discovery and understanding the documented ecosystem, but it is not a live specification. The catalog reports 18 pages that were 404 at crawl time; two other URLs were excluded by the source quality filter. Consult the full [offline document catalog](offline-document-catalog.md) and retrieve source text with `python scripts/permaweb_docs.py <number>`.
+
+## Known conflicts and unsafe areas
+
+| Area | Snapshot caveat | Required handling |
+|---|---|---|
+| Turbo SDK and browser uploads | Examples span different client versions and event/result shapes. Browser, Vite, vanilla HTML and Next.js setup guidance may not match a project's installed SDK. | Check the lockfile and installed types/exports. Treat event names, upload results, chunking, retry, folder reuse and browser signer guidance as version-specific. Test harmless data first. |
+| Turbo funding and pricing | Free-tier, credit, payment, approval, redemption and price statements are conditional and may change by network/account/time. | Obtain a current quote and verify the exact funding path and spend before any payment. Never turn a snapshot amount into a constant. |
+| ArNS and ar.io generations | The corpus contains both Solana-backed `@ar.io/sdk` material and legacy AO-era examples. Undername ownership/record delegation involves distinct authorities; omitted owner fields can change permissions. | Identify protocol generation from the installed package, network and live record. Verify signer authority, controller/delegation semantics, target, TTL and rollback before a record write. |
+| Gateway operator minimum stake | Different snapshot pages state conflicting minimum stake values (10,000 versus 20,000 ARIO). | Do not repeat or act on either number. Confirm live eligibility rules, network and token units before any stake or membership operation. |
+| aos, aoconnect and HyperBEAM runtime requirements | The pages describe different runtimes, versions, node roles and read/write paths; legacy `dryrun` examples are not universally equivalent to current reads. | Inspect the deployed process/node and pinned runtime/client versions. Verify exact read semantics and deployment compatibility before migration. |
+| ArFS private-drive encryption | The snapshot's privacy guidance conflicts on encryption modes (including CTR versus GCM) and upgrade behavior. | Do not choose an encryption mode from the archive. Use the current supported ArFS client/protocol, inspect authenticated encryption and key derivation requirements, and test restore/decryption before migration. |
+| AO blueprints and bots | Token, staking, voting, arena and bot samples include incomplete or unsafe authorization, arithmetic, state-transition or economic logic. | Treat them as teaching examples only. Independently audit sender/process authorization, integer arithmetic, replay/idempotency, state invariants, external calls and economic attacks; write tests before deployment. |
+| HyperBEAM paths/configuration | Path/device and patch/cache examples expose inconsistent state shapes and configuration instructions. TEE and node-signature statements also require threat-model context. | Inspect the exact node release, enabled devices and config schema. Validate paths and response shape on a disposable node; verify content/attestation independently. |
+| ar.io gateway operator docs | Filter grammar, environment variables, extensions, snapshots, moderation, TLS and upgrade instructions can describe version-specific or unreleased functionality. | Compare against the deployed release and current docs. Back up state. Require explicit confirmation before restart, reindex, database/snapshot replacement, moderation, routing, stake or TLS changes. |
+| Missing or excluded documentation | IDs 155–172 in the catalog are 404 pages from crawl time. The source also records two quality-filtered URLs that are not part of the 232 extracted documents. | Do not infer the missing page's content from its title or URL. Use adjacent local documents for orientation, then query a current official source only if the task needs that missing detail. |
+
+## Evidence and action policy
+
+- Use the local service map, active safety guides and bundled snapshot first for conceptual explanations and locating APIs/packages. Routine answers should not require web research when the snapshot is adequate.
+- Label snapshot-derived details as historical when they concern versions, APIs, fees, token units, network addresses, minimums, release status or operational commands.
+- For implementation, verify the relevant method against the installed package types and tests. For a current or consequential decision, check the smallest necessary detail in current official documentation.
+- Surface disagreements instead of silently selecting one source. Record what was verified, what remains uncertain and why a live check was necessary.
+- Require explicit user approval before signed writes, uploads, purchases, staking, transfers, production record changes, restarts, moderation, destructive data operations or changes with downtime/cost.
