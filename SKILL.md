@@ -66,6 +66,7 @@ python scripts/permaweb_upload_preflight.py <upload_directory_or_file> --json
 - Storage and uploads: [`references/arweave-storage-and-upload-safety.md`](references/arweave-storage-and-upload-safety.md)
 - Data access: [`references/gateway-access-and-verification.md`](references/gateway-access-and-verification.md)
 - Naming and protocol: [`references/arns-arfs-and-ar-io-protocol.md`](references/arns-arfs-and-ar-io-protocol.md)
+- Private drives and encryption: [`references/private-drives-and-encryption.md`](references/private-drives-and-encryption.md)
 - AO and HyperBEAM: [`references/ao-processes-and-hyperbeam.md`](references/ao-processes-and-hyperbeam.md)
 - Gateway operations: [`references/gateway-operations-safety.md`](references/gateway-operations-safety.md)
 - Service/package routing: [`references/service-and-package-map.md`](references/service-and-package-map.md)

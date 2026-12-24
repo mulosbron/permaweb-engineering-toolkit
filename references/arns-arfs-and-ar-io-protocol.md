@@ -8,7 +8,7 @@ ArNS names and undernames resolve through registry/ANT records to content identi
 
 ## ArFS file-system model
 
-ArFS supplies a logical drive/folder/file model on immutable storage. Metadata changes are new transactions associated with existing entity identifiers; file-content changes also require new data. Clients rebuild current state from indexed history, so pagination, ownership filtering, ordering, hidden/deleted flags, snapshots, and indexing completeness matter. Private drives require client-side encryption and careful key management; public tags and identifiers may still leak metadata.
+ArFS supplies a logical drive/folder/file model on immutable storage. Metadata changes are new transactions associated with existing entity identifiers; file-content changes also require new data. Clients rebuild current state from indexed history, so pagination, ownership filtering, ordering, hidden/deleted flags, snapshots, and indexing completeness matter. Private drives require client-side encryption and careful key management; public tags and identifiers may still leak metadata. See [private drives and encryption](private-drives-and-encryption.md).
 
 Treat protocol versions and private-drive upgrades as migrations. Preserve the existing drive identity and signing model, inspect old entities and client support, and test recovery before writing new metadata.
 

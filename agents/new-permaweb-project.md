@@ -11,6 +11,7 @@ references:
   - references/service-and-package-map.md
   - references/offline-document-catalog.md
   - references/snapshot-risk-register.md
+  - references/private-drives-and-encryption.md
 scripts:
   - scripts/permaweb_docs.py
   - scripts/permaweb_upload_preflight.py

@@ -53,6 +53,7 @@ This is the Claude Code skills folder. For another agent that reads `SKILL.md`, 
 - [arweave-storage-and-upload-safety](references/arweave-storage-and-upload-safety.md): immutability, uploads, public data, and approval checks.
 - [gateway-access-and-verification](references/gateway-access-and-verification.md): GraphQL discovery, retrieval, routing, and integrity.
 - [arns-arfs-and-ar-io-protocol](references/arns-arfs-and-ar-io-protocol.md): names, file-system entities, and ar.io protocol boundaries.
+- [private-drives-and-encryption](references/private-drives-and-encryption.md): ArFS keys, ciphers, public metadata and drive upgrades.
 - [ao-processes-and-hyperbeam](references/ao-processes-and-hyperbeam.md): AO messages/state, HyperBEAM reads, and migration risks.
 - [gateway-operations-safety](references/gateway-operations-safety.md): operational checks and confirmation gates for running a gateway.
 
